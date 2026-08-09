@@ -1,0 +1,15 @@
+BANK STATEMENT SUMMARY
+Account Holder: Arjun Nair
+Account Number: XXXXXX6650
+Statement Period: Jan 2026 - Jun 2026
+
+Average Monthly Balance: Rs. 42,000
+Average Monthly Credits (Inflow): Rs. 59,000
+Average Monthly Debits (Outflow): Rs. 51,000
+
+Existing EMI Deductions Observed:
+- Two-Wheeler Loan EMI: Rs. 3,200/month
+- Credit Card Auto-Debit: Rs. 5,500/month (average)
+
+No bounced payments or insufficient balance instances recorded
+in the last 6 months.

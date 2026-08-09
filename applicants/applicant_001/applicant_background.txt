@@ -1,0 +1,12 @@
+LOAN APPLICATION - APPLICANT DETAILS
+
+Applicant Name: Rohan Mehta
+Age: 31
+Employment Type: Salaried (Private Sector)
+Years at Current Employer: 5
+
+Loan Requested: Personal Loan
+Loan Amount Requested: Rs. 5,00,000
+Proposed Tenure: 36 months
+Estimated Monthly EMI (per applicant's own calculation): Rs. 16,200
+Stated Purpose: Home renovation

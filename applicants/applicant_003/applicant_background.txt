@@ -1,0 +1,12 @@
+LOAN APPLICATION - APPLICANT DETAILS
+
+Applicant Name: Arjun Nair
+Age: 29
+Employment Type: Salaried (Private Sector)
+Years at Current Employer: 3
+
+Loan Requested: Personal Loan
+Loan Amount Requested: Rs. 4,00,000
+Proposed Tenure: 36 months
+Estimated Monthly EMI (per applicant's own calculation): Rs. 14,700
+Stated Purpose: Medical expenses

@@ -1,0 +1,15 @@
+BANK STATEMENT SUMMARY
+Account Holder: Priya Sharma
+Account Number: XXXXXX1092
+Statement Period: Jan 2026 - Jun 2026
+
+Average Monthly Balance: Rs. 18,000
+Average Monthly Credits (Inflow): Rs. 38,000
+Average Monthly Debits (Outflow): Rs. 35,500
+
+Existing EMI Deductions Observed:
+- Personal Loan EMI: Rs. 8,200/month
+- Credit Card Auto-Debit: Rs. 3,800/month (average)
+
+2 instances of insufficient balance recorded in the last 6 months
+(March 2026, May 2026).

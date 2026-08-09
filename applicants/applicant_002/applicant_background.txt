@@ -1,0 +1,12 @@
+LOAN APPLICATION - APPLICANT DETAILS
+
+Applicant Name: Priya Sharma
+Age: 26
+Employment Type: Salaried (Private Sector)
+Years at Current Employer: 2
+
+Loan Requested: Personal Loan
+Loan Amount Requested: Rs. 3,00,000
+Proposed Tenure: 24 months
+Estimated Monthly EMI (per applicant's own calculation): Rs. 14,500
+Stated Purpose: Debt consolidation
