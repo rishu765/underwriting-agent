@@ -1,0 +1,7 @@
+{
+  "institution_name": "Default Bank",
+  "dti_threshold": 0.43,
+  "min_credit_score": 600,
+  "max_missed_payments": 2,
+  "min_income_multiple": 3
+}
